@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tejas Nichal | Student Portfolio</title>
+  <style>
+    :root {
+      --blue: #1d4ed8;
+      --blue-dark: #1e3a8a;
+      --blue-light: #eff6ff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --white: #ffffff;
+      --line: #dbeafe;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+    /* Navigation */
+    nav { background: var(--blue-dark); padding: 16px 0; }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; }
+    nav strong { font-size: 1.1rem; color: var(--white); }
+    nav a { color: #bfdbfe; text-decoration: none; margin-left: 18px; font-family: Arial, sans-serif; font-size: .95rem; }
+    nav a:hover, nav a:focus-visible { color: var(--white); }
+
+  
+    .hero-bg {
+      color: var(--white);
+      background-color: var(--blue);
+      background-image:
+        linear-gradient(rgba(29, 78, 216, 0.75), rgba(30, 58, 138, 0.45)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDQvzi4DO7qamCPU-2Y3O6HTF12anbIGxe_2TpAXeT2Q&s=10");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .hero { display: flex; align-items: center; gap: 36px; padding: 56px 20px 48px; }
+    .hero img {
+      width: 220px; height: 220px; object-fit: cover;
+      border-radius: 50%; border: 5px solid var(--white);
+      flex-shrink: 0; background: var(--white);
+    }
+    .hero h1 { font-size: 2.4rem; line-height: 1.15; margin-bottom: 8px; }
+    .hero p { color: #dbeafe; max-width: 46ch; }
+
+    /* Social links */
+    .social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .social a {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: Arial, sans-serif; font-size: .9rem;
+      padding: 7px 14px; border-radius: 999px;
+      background: var(--white); color: var(--blue);
+      text-decoration: none; font-weight: bold;
+    }
+    .social a:hover, .social a:focus-visible { background: var(--blue-light); }
+    .social svg { width: 16px; height: 16px; fill: currentColor; }
+
+    section { padding: 28px 0; border-top: 1px solid var(--line); }
+    main section:first-child { border-top: none; }
+    h2 { font-size: 1.5rem; margin-bottom: 14px; color: var(--blue-dark); }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+    .skills li {
+      font-family: Arial, sans-serif; font-size: .9rem;
+      padding: 6px 14px; background: var(--blue-light);
+      border: 1px solid var(--blue); border-radius: 999px; color: var(--blue);
+    }
+    .project { background: var(--blue-light); border-left: 4px solid var(--blue); border-radius: 6px; padding: 16px 20px; margin-bottom: 14px; }
+    .project h3 { font-size: 1.1rem; color: var(--blue-dark); }
+    .project p { color: var(--muted); }
+    .btn {
+      display: inline-block; margin-top: 8px; padding: 10px 22px;
+      background: var(--blue); color: var(--white); text-decoration: none;
+      border-radius: 6px; font-family: Arial, sans-serif;
+    }
+    .btn:hover, .btn:focus-visible { background: var(--blue-dark); }
+    footer { background: var(--blue-dark); text-align: center; color: #bfdbfe; padding: 24px 0; font-family: Arial, sans-serif; font-size: .85rem; }
+
+    @media (max-width: 600px) {
+      .hero { flex-direction: column; text-align: center; padding-top: 36px; }
+      .hero h1 { font-size: 1.9rem; }
+      .social { justify-content: center; }
+      nav a { margin-left: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="wrap">
+      <strong>Tejas Nichal </strong>
+      <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero-bg">
+    <header class="wrap hero">
+      <!--
+        TO USE YOUR OWN PHOTO:
+        1. Put your photo in the same folder as this file (e.g. photo.jpg)
+        2. Change src below to: src="photo.jpg"
+      -->
+      <img alt="Photo of Krushna Rajale"
+           src="tejas.jpeg">
+      <div>
+        <h1>Hi, I'm Tejas Nichal</h1>
+        <p>First-year Computer Engineering student at  Dr. D Y Patil College of Engineering & Innovation, Varale, Talegaon, Pune. I enjoy building small web apps and solving problems.</p>
+
+        <!-- Replace each href="#" with your own profile link -->
+        <div class="social">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.83v1.54h.05c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.11V21h-4v-4.97c0-1.19-.02-2.71-1.65-2.71-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://www.instagram.com/tejas.nichal" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+            Instagram
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            GitHub
+          </a>
+          
+          <a href="https://x.com/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.19L2 3h6.33l4.37 5.78L17.75 3zm-1.08 16.16h1.7L7.4 4.74H5.58l11.09 14.42z"/></svg>
+            X
+          </a>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main class="wrap">
+    <section id="about">
+      <h2>About me</h2>
+      <h3>DIV : B</h3>
+      <h3>Roll No: 11222</h3>
+      <p>I am First-year CE student at  Dr. D Y Patil College of Engineering and also a curious learner who likes turning ideas into working projects. Outside class, I play chess, volunteer at a coding club, and read about space science.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML &amp; CSS</li>
+        <li>Video Editor</li>
+        <li>Teamwork</li>
+        <li>Communication</li>
+        <li>Python</li>
+        
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>personal portfolio</h3>
+        <p>A personal portfolio showcases my best work, skills, background, and contact details in one place to attract clients, employers, or collaborators.</p>
+      </div>
+      <div class="project">
+        <h3>Clinic update</h3>
+        <p>Gives current infromation about Clinic near you.</p>
+      </div>
+      <div class="project">
+        <h3>Personal Budget Tracker</h3>
+        <p>A Python tool that records daily expenses and shows monthly totals.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: tejasnichal79@gmail.com</p>
+      <a class="btn" href="tejasnichal79@gmail.com">Send me an email</a>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Tejas Nichal</footer>
+
+</body>
+</html>
